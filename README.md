@@ -82,3 +82,7 @@ See the full **[3D Volume Diff Report](reports/README.md)** for the complete 74-
 All original mechanical designs and reference STEP/STL geometry are by **Voron Design**:
 - Official repository: [github.com/VoronDesign/Voron-2](https://github.com/VoronDesign/Voron-2)
 - StealthBurner toolhead: [github.com/VoronDesign/Voron-Stealthburner](https://github.com/VoronDesign/Voron-Stealthburner)
+
+## License
+
+This project is a modified, parametric SolidCraft derivative of the [Voron Design Voron-2](https://github.com/VoronDesign/Voron-2) and [Voron-Stealthburner](https://github.com/VoronDesign/Voron-Stealthburner) CAD repositories and is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see [LICENSE](LICENSE) for details.
