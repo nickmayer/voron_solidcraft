@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "voron-2-4",
+  "name": "Voron 2.4r2 (Parametric)",
+  "kind": "model",
+  "version": "1.0.0",
+  "licence": "GPL-3.0",
+  "min_app_version": "0.65.0",
+  "summary": "Fully parametric SolidCraft recreation of the Voron 2.4r2 3D printer (250/300/350 mm) with rigged toolhead and doors.",
+  "description": "README.md",
+  "category": "mechanical",
+  "tags": [
+    "voron",
+    "voron-2-4",
+    "3d-printer",
+    "corexy",
+    "parametric",
+    "assembly",
+    "stealthburner"
+  ],
+  "files": [
+    { "path": "voron24.sc", "role": "design" },
+    { "path": "toolhead_stealthburner.sc", "role": "design" },
+    { "path": "docs/preview.webp", "role": "image" }
+  ]
+}

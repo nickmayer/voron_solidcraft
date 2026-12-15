@@ -1,5 +1,7 @@
 # Voron 2.4r2 — Parametric SolidCraft Recreation
 
+![Voron 2.4r2 Parametric Assembly](docs/preview.webp)
+
 A fully parametric [SolidCraft](https://solidcraft.com) CAD recreation of the **Voron 2.4r2** 3D printer, rebuilt from scratch as native, feature-based `.sc` models directly from the official [Voron Design Voron-2](https://github.com/VoronDesign/Voron-2) STEP and STL reference files.
 
 Rather than importing dumb solids, every printed and sourced part is reconstructed with clean functional datums, named design-intent parameters, DOF-0 sketches, proper feature build order, and real mechanical joints in the top-level assembly.
