@@ -1,0 +1,9 @@
+﻿# SolidCraft backups and lock files
+*.bak
+.~*.lock
+
+# Archived / non-tracked CAD files
+/old/
+
+# Python caches
+__pycache__/
